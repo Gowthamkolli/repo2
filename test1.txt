@@ -1,10 +1,1 @@
- Volume in drive F is HDD 
- Volume Serial Number is A82A-2F5B
-
- Directory of F:\training\my project
-
-27-12-2026  00:32    <DIR>          .
-27-12-2026  00:31    <DIR>          ..
-27-12-2026  00:32                 0 test1.txt
-               1 File(s)              0 bytes
-               2 Dir(s)  326,364,889,088 bytes free
+change 1
